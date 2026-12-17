@@ -3,7 +3,7 @@
 🛠️ I’m currently working on:  
 Projects using the **Full stack** and contributing to my NGO’s website **UDDESHHYA** [**Link**](https://uddeshhya.in/).
 
-🌐 [**Check out my portfolio**](https://devprashant-beige.vercel.app/)
+🌐 [**Check out my portfolio**](https://www.prashantdev.site/)
 
 📄 [**View my resume**](https://drive.google.com/file/d/1RGaHOIE9dorVkU2AonawDqL2aHhT2WCt/view?usp=sharing)
 
